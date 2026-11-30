@@ -53,6 +53,7 @@ journey of DSA
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Rabindra-Maity/LeetCode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Rabindra-Maity/LeetCode/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Rabindra-Maity/LeetCode/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Rabindra-Maity/LeetCode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Rabindra-Maity/LeetCode/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3516-find-closest-person](https://github.com/Rabindra-Maity/LeetCode/tree/master/3516-find-closest-person) |
 | [3895-count-digit-appearances](https://github.com/Rabindra-Maity/LeetCode/tree/master/3895-count-digit-appearances) |
@@ -76,6 +77,7 @@ journey of DSA
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Rabindra-Maity/LeetCode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Rabindra-Maity/LeetCode/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Rabindra-Maity/LeetCode/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Rabindra-Maity/LeetCode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Rabindra-Maity/LeetCode/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3708-longest-fibonacci-subarray](https://github.com/Rabindra-Maity/LeetCode/tree/master/3708-longest-fibonacci-subarray) |
 | [3895-count-digit-appearances](https://github.com/Rabindra-Maity/LeetCode/tree/master/3895-count-digit-appearances) |
