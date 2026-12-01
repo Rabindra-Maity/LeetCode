@@ -57,6 +57,7 @@ journey of DSA
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Rabindra-Maity/LeetCode/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3516-find-closest-person](https://github.com/Rabindra-Maity/LeetCode/tree/master/3516-find-closest-person) |
 | [3895-count-digit-appearances](https://github.com/Rabindra-Maity/LeetCode/tree/master/3895-count-digit-appearances) |
+| [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Rabindra-Maity/LeetCode/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 | [3959-check-good-integer](https://github.com/Rabindra-Maity/LeetCode/tree/master/3959-check-good-integer) |
 ## Array
 |  |
@@ -216,4 +217,8 @@ journey of DSA
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Rabindra-Maity/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+## Number Theory
+|  |
+| ------- |
+| [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Rabindra-Maity/LeetCode/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 <!---LeetCode Topics End-->
