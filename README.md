@@ -46,6 +46,7 @@ journey of DSA
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Rabindra-Maity/LeetCode/tree/master/0204-count-primes) |
+| [0342-power-of-four](https://github.com/Rabindra-Maity/LeetCode/tree/master/0342-power-of-four) |
 | [0415-add-strings](https://github.com/Rabindra-Maity/LeetCode/tree/master/0415-add-strings) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Rabindra-Maity/LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2396-strictly-palindromic-number](https://github.com/Rabindra-Maity/LeetCode/tree/master/2396-strictly-palindromic-number) |
@@ -169,6 +170,7 @@ journey of DSA
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Rabindra-Maity/LeetCode/tree/master/0078-subsets) |
+| [0342-power-of-four](https://github.com/Rabindra-Maity/LeetCode/tree/master/0342-power-of-four) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -237,4 +239,8 @@ journey of DSA
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Rabindra-Maity/LeetCode/tree/master/0204-count-primes) |
+## Recursion
+|  |
+| ------- |
+| [0342-power-of-four](https://github.com/Rabindra-Maity/LeetCode/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
