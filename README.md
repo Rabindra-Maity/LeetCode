@@ -46,6 +46,7 @@ journey of DSA
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Rabindra-Maity/LeetCode/tree/master/0204-count-primes) |
+| [0326-power-of-three](https://github.com/Rabindra-Maity/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Rabindra-Maity/LeetCode/tree/master/0342-power-of-four) |
 | [0415-add-strings](https://github.com/Rabindra-Maity/LeetCode/tree/master/0415-add-strings) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Rabindra-Maity/LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -242,5 +243,6 @@ journey of DSA
 ## Recursion
 |  |
 | ------- |
+| [0326-power-of-three](https://github.com/Rabindra-Maity/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Rabindra-Maity/LeetCode/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
