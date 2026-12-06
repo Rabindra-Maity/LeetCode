@@ -19,6 +19,7 @@ journey of DSA
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/Rabindra-Maity/LeetCode/tree/master/0012-integer-to-roman) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Rabindra-Maity/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/Rabindra-Maity/LeetCode/tree/master/0058-length-of-last-word) |
 | [0387-first-unique-character-in-a-string](https://github.com/Rabindra-Maity/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
@@ -45,6 +46,7 @@ journey of DSA
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/Rabindra-Maity/LeetCode/tree/master/0012-integer-to-roman) |
 | [0204-count-primes](https://github.com/Rabindra-Maity/LeetCode/tree/master/0204-count-primes) |
 | [0326-power-of-three](https://github.com/Rabindra-Maity/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Rabindra-Maity/LeetCode/tree/master/0342-power-of-four) |
@@ -147,6 +149,7 @@ journey of DSA
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/Rabindra-Maity/LeetCode/tree/master/0012-integer-to-roman) |
 | [0229-majority-element-ii](https://github.com/Rabindra-Maity/LeetCode/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/Rabindra-Maity/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Rabindra-Maity/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
