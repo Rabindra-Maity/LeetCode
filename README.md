@@ -54,6 +54,7 @@ journey of DSA
 | [0415-add-strings](https://github.com/Rabindra-Maity/LeetCode/tree/master/0415-add-strings) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Rabindra-Maity/LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2119-a-number-after-a-double-reversal](https://github.com/Rabindra-Maity/LeetCode/tree/master/2119-a-number-after-a-double-reversal) |
+| [2169-count-operations-to-obtain-zero](https://github.com/Rabindra-Maity/LeetCode/tree/master/2169-count-operations-to-obtain-zero) |
 | [2396-strictly-palindromic-number](https://github.com/Rabindra-Maity/LeetCode/tree/master/2396-strictly-palindromic-number) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Rabindra-Maity/LeetCode/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Rabindra-Maity/LeetCode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
@@ -218,6 +219,7 @@ journey of DSA
 | ------- |
 | [0415-add-strings](https://github.com/Rabindra-Maity/LeetCode/tree/master/0415-add-strings) |
 | [2109-adding-spaces-to-a-string](https://github.com/Rabindra-Maity/LeetCode/tree/master/2109-adding-spaces-to-a-string) |
+| [2169-count-operations-to-obtain-zero](https://github.com/Rabindra-Maity/LeetCode/tree/master/2169-count-operations-to-obtain-zero) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Rabindra-Maity/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Rabindra-Maity/LeetCode/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3959-check-good-integer](https://github.com/Rabindra-Maity/LeetCode/tree/master/3959-check-good-integer) |
