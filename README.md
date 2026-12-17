@@ -65,6 +65,7 @@ journey of DSA
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Rabindra-Maity/LeetCode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Rabindra-Maity/LeetCode/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3516-find-closest-person](https://github.com/Rabindra-Maity/LeetCode/tree/master/3516-find-closest-person) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Rabindra-Maity/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3895-count-digit-appearances](https://github.com/Rabindra-Maity/LeetCode/tree/master/3895-count-digit-appearances) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Rabindra-Maity/LeetCode/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 | [3959-check-good-integer](https://github.com/Rabindra-Maity/LeetCode/tree/master/3959-check-good-integer) |
@@ -92,6 +93,7 @@ journey of DSA
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Rabindra-Maity/LeetCode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Rabindra-Maity/LeetCode/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3708-longest-fibonacci-subarray](https://github.com/Rabindra-Maity/LeetCode/tree/master/3708-longest-fibonacci-subarray) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Rabindra-Maity/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3895-count-digit-appearances](https://github.com/Rabindra-Maity/LeetCode/tree/master/3895-count-digit-appearances) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Rabindra-Maity/LeetCode/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## String Matching
