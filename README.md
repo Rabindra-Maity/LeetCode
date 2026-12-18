@@ -43,6 +43,7 @@ journey of DSA
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Rabindra-Maity/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2418-sort-the-people](https://github.com/Rabindra-Maity/LeetCode/tree/master/2418-sort-the-people) |
 | [3110-score-of-a-string](https://github.com/Rabindra-Maity/LeetCode/tree/master/3110-score-of-a-string) |
+| [3340-check-balanced-string](https://github.com/Rabindra-Maity/LeetCode/tree/master/3340-check-balanced-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rabindra-Maity/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
