@@ -55,6 +55,7 @@ journey of DSA
 | [0204-count-primes](https://github.com/Rabindra-Maity/LeetCode/tree/master/0204-count-primes) |
 | [0326-power-of-three](https://github.com/Rabindra-Maity/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Rabindra-Maity/LeetCode/tree/master/0342-power-of-four) |
+| [0357-count-numbers-with-unique-digits](https://github.com/Rabindra-Maity/LeetCode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0415-add-strings](https://github.com/Rabindra-Maity/LeetCode/tree/master/0415-add-strings) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Rabindra-Maity/LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/Rabindra-Maity/LeetCode/tree/master/1716-calculate-money-in-leetcode-bank) |
@@ -186,6 +187,7 @@ journey of DSA
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Rabindra-Maity/LeetCode/tree/master/0078-subsets) |
+| [0357-count-numbers-with-unique-digits](https://github.com/Rabindra-Maity/LeetCode/tree/master/0357-count-numbers-with-unique-digits) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -266,4 +268,8 @@ journey of DSA
 | ------- |
 | [0326-power-of-three](https://github.com/Rabindra-Maity/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Rabindra-Maity/LeetCode/tree/master/0342-power-of-four) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0357-count-numbers-with-unique-digits](https://github.com/Rabindra-Maity/LeetCode/tree/master/0357-count-numbers-with-unique-digits) |
 <!---LeetCode Topics End-->
