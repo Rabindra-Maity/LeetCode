@@ -7,6 +7,7 @@ journey of DSA
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Rabindra-Maity/LeetCode/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/Rabindra-Maity/LeetCode/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Rabindra-Maity/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Rabindra-Maity/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0917-reverse-only-letters](https://github.com/Rabindra-Maity/LeetCode/tree/master/0917-reverse-only-letters) |
@@ -78,6 +79,7 @@ journey of DSA
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Rabindra-Maity/LeetCode/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/Rabindra-Maity/LeetCode/tree/master/0015-3sum) |
 | [0078-subsets](https://github.com/Rabindra-Maity/LeetCode/tree/master/0078-subsets) |
 | [0204-count-primes](https://github.com/Rabindra-Maity/LeetCode/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Rabindra-Maity/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -125,6 +127,7 @@ journey of DSA
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Rabindra-Maity/LeetCode/tree/master/0015-3sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Rabindra-Maity/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/Rabindra-Maity/LeetCode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Rabindra-Maity/LeetCode/tree/master/0242-valid-anagram) |
